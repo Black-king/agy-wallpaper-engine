@@ -5,8 +5,23 @@
 <h1 align="center">agy-wallpaper-engine</h1>
 
 <p align="center">
-  面向 Antigravity 的纯插件动态壁纸与液态玻璃（Liquid Glass）外观引擎<br/>
-  影院主舞台 · 3D Cover Flow 胶片底轨 · Steam Wallpaper Engine 原生接入 · 零额外 .exe · 零 Agent Token 开销
+  <strong>面向 Antigravity 的纯插件动态壁纸与液态玻璃（Liquid Glass）外观引擎</strong>
+</p>
+
+<p align="center">
+  影院主舞台 · 3D Cover Flow 胶片底轨 · Steam Wallpaper Engine 原生接入 · 自定义会话头像 · 零额外 .exe · 零 Agent Token 开销
+</p>
+
+<p align="center">
+  <a href="https://github.com/Black-king/agy-wallpaper-engine/releases"><img src="https://img.shields.io/github/v/release/Black-king/agy-wallpaper-engine?label=Release&color=2563eb" height="20" alt="Release" /></a>&nbsp;<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-22c55e" height="20" alt="License MIT" /></a>&nbsp;<img src="https://img.shields.io/badge/Antigravity-Pure%20Plugin-6366f1" height="20" alt="Antigravity Pure Plugin" />&nbsp;<img src="https://img.shields.io/badge/Platform-Windows-0ea5e9" height="20" alt="Platform Windows" />
+</p>
+
+<p align="center">
+  <strong>简体中文</strong> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
+  <a href="#界面预览">界面预览</a> | <a href="#核心特性">核心特性</a> | <a href="#安装与使用">安装与使用</a> | <a href="#参考与致谢references--acknowledgments">参考与致谢</a>
 </p>
 
 ---
@@ -98,7 +113,12 @@ agy-wallpaper-engine/
 ### 前置条件
 
 1. 已安装 **Antigravity** 桌面端（Windows）。
-2. Antigravity 已开启本地调试端口（`--remote-debugging-port=0`，可通过启动参数或已开启该能力的插件如 `agy-powertools` 启用）。
+2. Antigravity 已开启本地调试端口（`--remote-debugging-port=0`）：
+   - **方式 A（推荐，改快捷方式）**：右键桌面或开始菜单中的 Antigravity 快捷方式 → **属性** → 在「目标（Target）」末尾**双引号外空一格**追加 `--remote-debugging-port=0` → 确定并彻底重启 Antigravity。示例：
+     ```text
+     "C:\Users\<用户名>\AppData\Local\Programs\antigravity\Antigravity.exe" --remote-debugging-port=0
+     ```
+   - **方式 B**：如果你已安装 `agy-powertools` 等自带开启调试端口的插件，则无需重复配置。
 3. （可选）已安装 Steam **Wallpaper Engine** 以自动扫描工坊壁纸；未安装也可直接上传本地图片/视频或导入本地绝对路径。
 
 ### 安装步骤
