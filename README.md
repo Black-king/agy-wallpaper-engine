@@ -65,20 +65,20 @@ agy-wallpaper-engine/
 
 1. 已安装 **Antigravity** 桌面端（Windows）。
 2. Antigravity 已开启本地调试端口（`--remote-debugging-port=0`，可通过启动参数或已开启该能力的插件如 `agy-powertools` 启用）。
-3. （可选）已安装 Steam **Wallpaper Engine**（AppID `431960`）以自动扫描工坊壁纸；未安装也可直接上传本地图片/视频或导入本地绝对路径。
+3. （可选）已安装 Steam **Wallpaper Engine** 以自动扫描工坊壁纸；未安装也可直接上传本地图片/视频或导入本地绝对路径。
 
 ### 安装步骤
 
 1. 克隆或下载本仓库到 Antigravity 全局插件目录：
 
 ```bash
-git clone https://github.com/<your-username>/agy-wallpaper-engine.git ~/.gemini/config/plugins/agy-wallpaper-engine
+git clone https://github.com/Black-king/agy-wallpaper-engine.git ~/.gemini/config/plugins/agy-wallpaper-engine
 ```
 
 Windows PowerShell 示例：
 
 ```powershell
-git clone https://github.com/<your-username>/agy-wallpaper-engine.git "$env:USERPROFILE\.gemini\config\plugins\agy-wallpaper-engine"
+git clone https://github.com/Black-king/agy-wallpaper-engine.git "$env:USERPROFILE\.gemini\config\plugins\agy-wallpaper-engine"
 ```
 
 2. 在 Antigravity 的 **Plugins / Customizations** 页面确认启用 `agy-wallpaper-engine`。
@@ -91,9 +91,6 @@ git clone https://github.com/<your-username>/agy-wallpaper-engine.git "$env:USER
 本项目的架构设计与部分功能实现参考并受益于以下优秀开源项目，特此致谢：
 
 - **[elysia395/dsh-wallpaper-engine](https://github.com/elysia395/dsh-wallpaper-engine)** — 参考了 Steam Wallpaper Engine 工坊扫描、`scene.pkg` / `.tex` 资源提取、画面与音轨调节项以及自定义会话头像的交互设计。
-- **[WhiteBr1ck/agy-powertools](https://github.com/WhiteBr1ck/agy-powertools)** — 参考了 Antigravity 纯插件 `sidecar` 辅助面板形态与通过本地调试端口（CDP）实时注入界面的工程架构。
-- **[huaiyuechusan/Antigravity-Skin](https://github.com/huaiyuechusan/Antigravity-Skin)** — 参考了 Antigravity 液态玻璃（Liquid Glass）视觉分层与界面透明化样式思路。
-
 ---
 
 ## 免责声明与许可
