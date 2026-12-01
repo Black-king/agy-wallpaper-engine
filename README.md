@@ -11,6 +11,39 @@
 
 ---
 
+## 界面预览
+
+### 影院主舞台 + 3D Cover Flow 胶片底轨
+
+左侧为 Antigravity 液态玻璃动态壁纸实机效果，右侧为 `agy-wallpaper-engine` 原生侧栏控制面板（实时动态预览、主色氛围光、悬浮 HUD 快捷胶囊、内容分级筛选与 3D 胶片底轨）：
+
+![影院主舞台与 3D 胶片底轨](docs/preview-cinema-stage.jpg)
+
+### 外观调节、液态玻璃与自定义会话头像
+
+支持液态玻璃透明度/模糊/饱和度调节、6 套风格预设、一键「吸取壁纸色」与自定义字体；开启自定义会话头像后，对话消息自动左右分列并展示双方头像：
+
+![外观调节与自定义会话头像](docs/preview-appearance-avatars.jpg)
+
+### 画面精调、独立伴奏音轨与壁纸库管理
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/preview-playback-audio.jpg" alt="画面与声音调节" />
+      <br />
+      <sub><b>画面与声音</b>：模糊 / 亮度 / 对比度 / 偏移 / 缩放 / 适配 / 倍速 / 独立 BGM 音轨与失焦暂停</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/preview-library-about.jpg" alt="壁纸库与版本检测" />
+      <br />
+      <sub><b>壁纸库与关于</b>：Steam Wallpaper Engine 扫描、拖拽 / 路径导入、自动轮播与 GitHub 版本更新检测</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 核心特性
 
 - **影院主舞台 + 3D 胶片底轨**
@@ -40,6 +73,7 @@ agy-wallpaper-engine/
 ├── plugin.json              # Antigravity 插件清单
 ├── assets/
 │   └── logo.svg             # 插件矢量图标
+├── docs/                    # README 界面预览截图
 ├── sidecars/
 │   └── skin/
 │       ├── sidecar.json     # 辅助侧栏（AUX_PANE）配置
@@ -69,16 +103,24 @@ agy-wallpaper-engine/
 
 ### 安装步骤
 
-1. 克隆或下载本仓库到 Antigravity 全局插件目录：
+1. 克隆本仓库到 Antigravity 全局插件目录：
 
-```bash
-git clone https://github.com/Black-king/agy-wallpaper-engine.git ~/.gemini/config/plugins/agy-wallpaper-engine
-```
-
-Windows PowerShell 示例：
+- **Windows PowerShell**：
 
 ```powershell
 git clone https://github.com/Black-king/agy-wallpaper-engine.git "$env:USERPROFILE\.gemini\config\plugins\agy-wallpaper-engine"
+```
+
+- **Windows CMD（命令提示符）**：
+
+```cmd
+git clone https://github.com/Black-king/agy-wallpaper-engine.git "%USERPROFILE%\.gemini\config\plugins\agy-wallpaper-engine"
+```
+
+- **macOS / Linux / Git Bash**：
+
+```bash
+git clone https://github.com/Black-king/agy-wallpaper-engine.git ~/.gemini/config/plugins/agy-wallpaper-engine
 ```
 
 2. 在 Antigravity 的 **Plugins / Customizations** 页面确认启用 `agy-wallpaper-engine`。
