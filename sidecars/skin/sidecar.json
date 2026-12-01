@@ -1,0 +1,26 @@
+{
+  "command": "node",
+  "args": [
+    "main.mjs"
+  ],
+  "env": {
+    "NODE_USE_ENV_PROXY": "0"
+  },
+  "restart_policy": "always",
+  "display_name": "agy-wallpaper-engine",
+  "description": "Liquid Glass theme and Wallpaper Engine control panel for Antigravity.",
+  "has_web_ui": true,
+  "agent_permissions": {
+    "allows_user_interactions": false
+  },
+  "ui_config": {
+    "display_name": "agy-wallpaper-engine",
+    "views": [
+      {
+        "path": "/",
+        "entrypoint": "SIDECAR_UI_ENTRYPOINT_AUX_PANE",
+        "title": "agy-wallpaper-engine"
+      }
+    ]
+  }
+}

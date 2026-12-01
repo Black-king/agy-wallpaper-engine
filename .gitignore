@@ -1,0 +1,20 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Node / Logs / Temp
+node_modules/
+*.log
+npm-debug.log*
+.tmp-*
+
+# Local user data (never commit personal settings or media)
+plugin_data/
+settings.json
+avatars/
+custom/
+scene-cache/

@@ -1,0 +1,8 @@
+{
+  "name": "agy-wallpaper-engine",
+  "displayName": "agy-wallpaper-engine",
+  "version": "1.0.0",
+  "description": "Pure-plugin wallpaper and Liquid Glass appearance engine for Antigravity with Cinema Cover Flow stage, Steam Wallpaper Engine scanning, local image/video wallpapers, and zero agent token overhead.",
+  "repository": "",
+  "logo": "assets/logo.svg"
+}

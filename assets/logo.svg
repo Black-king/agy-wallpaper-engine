@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="tileBg" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#131C3A"/>
+      <stop offset="55%" stop-color="#0B1024"/>
+      <stop offset="100%" stop-color="#191032"/>
+    </linearGradient>
+    <radialGradient id="auroraGlow" cx="28%" cy="22%" r="74%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.36"/>
+      <stop offset="48%" stop-color="#6366F1" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#0B1024" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="10%" y1="12%" x2="90%" y2="88%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="52%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="playMain" x1="15%" y1="10%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="58%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+    <linearGradient id="playFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.96"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep obsidian-indigo squircle tile -->
+  <rect x="6" y="6" width="116" height="116" rx="30" fill="url(#tileBg)"/>
+  <rect x="6" y="6" width="116" height="116" rx="30" fill="url(#auroraGlow)"/>
+  <rect x="7.5" y="7.5" width="113" height="113" rx="28.5" fill="none" stroke="url(#rimGrad)" stroke-width="2.5"/>
+
+  <!-- Mathematically exact r=39 luminous engine orbit arc centered at (64,64) -->
+  <path
+    d="M 85.81 31.67 A 39 39 0 1 0 102.15 55.89"
+    fill="none"
+    stroke="url(#ringGrad)"
+    stroke-width="8.5"
+    stroke-linecap="round"
+  />
+
+  <!-- Crisp starlight spark centered in the orbit opening -->
+  <path
+    d="M 97.5 31 L 100.1 37.9 L 107 40.5 L 100.1 43.1 L 97.5 50 L 94.9 43.1 L 88 40.5 L 94.9 37.9 Z"
+    fill="#67E8F9"
+  />
+
+  <!-- Sculpted Cinema Play Prism optically centered at (64,64) -->
+  <path
+    d="M 51 45 C 51 41.8 54.4 39.9 57.1 41.6 L 84.3 59.6 C 86.7 61.2 86.7 64.8 84.3 66.4 L 57.1 84.4 C 54.4 86.1 51 84.2 51 81 Z"
+    fill="url(#playMain)"
+  />
+  <path
+    d="M 51 63 L 85.7 63 C 85.9 64.4 85.4 65.7 84.3 66.4 L 57.1 84.4 C 54.4 86.1 51 84.2 51 81 Z"
+    fill="url(#playFacet)"
+    fill-opacity="0.46"
+  />
+</svg>
